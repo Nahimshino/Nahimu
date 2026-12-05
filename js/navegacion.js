@@ -52,6 +52,21 @@
 
     window.nahimuIrA = goTo;
 
+    // Evitar arrastrar imágenes y copiar contenido fuera del formulario.
+    const isEditable = (node) => node instanceof Element && Boolean(node.closest('input, textarea, select, [contenteditable="true"]'));
+
+    document.addEventListener('dragstart', (event) => {
+        if (event.target instanceof HTMLImageElement) {
+            event.preventDefault();
+        }
+    });
+
+    document.addEventListener('copy', (event) => {
+        if (!isEditable(document.activeElement)) {
+            event.preventDefault();
+        }
+    });
+
     document.addEventListener('click', (event) => {
         const link = event.target instanceof Element ? event.target.closest('a[data-seccion]') : null;
 

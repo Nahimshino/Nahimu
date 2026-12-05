@@ -2270,3 +2270,38 @@ body.visor-open {
         justify-content: flex-start;
     }
 }
+
+/* Evitar selección y copia de textos, iconos e imágenes (excepto en el formulario) */
+body {
+    -webkit-user-select: none;
+    user-select: none;
+    caret-color: transparent;
+    -webkit-tap-highlight-color: transparent;
+}
+
+input,
+textarea,
+select,
+[contenteditable="true"] {
+    -webkit-user-select: text;
+    user-select: text;
+    caret-color: auto;
+}
+
+img,
+svg,
+.gallery-card__face,
+.gallery-card__slide,
+.work-piece__slide {
+    -webkit-user-drag: none;
+    user-drag: none;
+}
+
+::selection {
+    background: transparent;
+}
+
+input::selection,
+textarea::selection {
+    background: rgba(250, 30, 90, 0.25);
+}
