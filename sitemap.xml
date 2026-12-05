@@ -7,7 +7,7 @@
         <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/og/nahimu-og.jpg</image:loc></image:image>
     </url>
     <url>
-        <loc>https://nahimshino.github.io/Nahimu/work.html</loc>
+        <loc>https://nahimshino.github.io/Nahimu/proyectos</loc>
         <lastmod>2026-12-05</lastmod>
         <priority>0.9</priority>
         <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/radio-jumandy/radio-jumandy-portada.webp</image:loc></image:image>
@@ -36,7 +36,7 @@
         <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/vidas-invisibles/vidas-invisibles-detalle-2.webp</image:loc></image:image>
     </url>
     <url>
-        <loc>https://nahimshino.github.io/Nahimu/about-contact.html</loc>
+        <loc>https://nahimshino.github.io/Nahimu/sobre-mi</loc>
         <lastmod>2026-12-05</lastmod>
         <priority>0.8</priority>
         <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/about/nahim-escudero-retrato.webp</image:loc></image:image>

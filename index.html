@@ -32,6 +32,8 @@
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
     <link rel="preconnect" href="https://unpkg.com" crossorigin>
     <link rel="stylesheet" href="styles.css">
+    <script src="js/navegacion.js" defer></script>
+    <script src="js/rotacion.js" defer></script>
 
     <script type="application/ld+json">
     {
@@ -59,7 +61,8 @@
                 "knowsLanguage": ["es", "en"],
                 "sameAs": [
                     "https://www.instagram.com/bueno_nfh/",
-                    "https://www.linkedin.com/in/nahim-escudero-824821280/"
+                    "https://www.linkedin.com/in/nahim-escudero-824821280/",
+                    "https://www.behance.net/nahimescudero"
                 ]
             }
         ]
@@ -79,15 +82,15 @@
 
     <nav class="site-nav" id="siteNav" aria-label="Primary navigation" aria-hidden="true" inert>
         <div class="site-nav__links">
-            <a class="site-nav__link" href="#hero" aria-current="page">HOME</a>
+            <a class="site-nav__link" href="./" data-seccion="hero" aria-current="page">HOME</a>
             <span class="site-nav__slash" aria-hidden="true">/</span>
-            <a class="site-nav__link" href="#gallery">GALLERY</a>
+            <a class="site-nav__link" href="./" data-seccion="gallery">GALLERY</a>
             <span class="site-nav__slash" aria-hidden="true">/</span>
-            <a class="site-nav__link" href="work.html">WORK</a>
+            <a class="site-nav__link" href="proyectos">WORK</a>
             <span class="site-nav__slash" aria-hidden="true">/</span>
-            <a class="site-nav__link" href="about-contact.html#about">ABOUT ME</a>
+            <a class="site-nav__link" href="sobre-mi" data-seccion="about">ABOUT ME</a>
             <span class="site-nav__slash" aria-hidden="true">/</span>
-            <a class="site-nav__link" href="about-contact.html#contact">CONTACT</a>
+            <a class="site-nav__link" href="sobre-mi" data-seccion="contact">CONTACT</a>
         </div>
     </nav>
 
@@ -295,7 +298,7 @@
             <div class="gallery__grid gallery__grid--eight" aria-label="Gallery artwork cards">
                 <article class="gallery-card gallery-card--wide gallery-card--1" tabindex="0" aria-label="RADIO JUMANDY, 2026" title="RADIO JUMANDY, 2026 – ver proyecto / view project" data-work-target="radio-jumandy">
                     <div class="gallery-card__inner">
-                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/work/radio-jumandy/radio-jumandy-tarjeta.webp');"></div>
+                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/work/radio-jumandy/radio-jumandy-tarjeta.webp');" data-slides="img/work/radio-jumandy/radio-jumandy-tarjeta.webp|img/work/radio-jumandy/radio-jumandy-portada.webp|img/work/radio-jumandy/radio-jumandy-detalle-1.webp|img/work/radio-jumandy/radio-jumandy-detalle-2.webp|img/work/radio-jumandy/radio-jumandy-detalle-3.webp"></div>
                         <div class="gallery-card__face gallery-card__face--back" style="--card-back-bg: #ffff00; --card-back-fg: #121212;">
                             <span class="gallery-card__back-title">RADIO JUMANDY</span>
                             <span class="gallery-card__back-year">2026</span>
@@ -306,7 +309,7 @@
 
                 <article class="gallery-card gallery-card--wide gallery-card--2" tabindex="0" aria-label="CEMPLAZA CLUB, 2026" title="CEMPLAZA CLUB, 2026 – ver proyecto / view project" data-work-target="cemplaza-club">
                     <div class="gallery-card__inner">
-                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/work/cemplaza-club/cemplaza-club-portada.webp');"></div>
+                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/work/cemplaza-club/cemplaza-club-portada.webp');" data-slides="img/work/cemplaza-club/cemplaza-club-portada.webp|img/work/cemplaza-club/cemplaza-club-detalle-1.webp|img/work/cemplaza-club/cemplaza-club-detalle-2.webp|img/work/cemplaza-club/cemplaza-club-detalle-3.webp|img/work/cemplaza-club/cemplaza-club-detalle-4.webp"></div>
                         <div class="gallery-card__face gallery-card__face--back" style="--card-back-bg: #01fff5; --card-back-fg: #121212;">
                             <span class="gallery-card__back-title">CEMPLAZA CLUB</span>
                             <span class="gallery-card__back-year">2026</span>
@@ -317,7 +320,7 @@
 
                 <article class="gallery-card gallery-card--square gallery-card--3" tabindex="0" aria-label="MuNa, 2026" title="MuNa, 2026 – ver proyecto / view project" data-work-target="muna-identidad">
                     <div class="gallery-card__inner">
-                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/work/muna-identidad/muna-identidad-tarjeta-banderolas.webp');"></div>
+                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/work/muna-identidad/muna-identidad-tarjeta-banderolas.webp');" data-slides="img/work/muna-identidad/muna-identidad-tarjeta-banderolas.webp|img/work/muna-identidad/muna-identidad-portada.webp|img/work/muna-identidad/muna-identidad-detalle-1.webp|img/work/muna-identidad/muna-identidad-detalle-2.webp|img/work/muna-identidad/muna-identidad-detalle-3.webp|img/work/muna-identidad/muna-identidad-detalle-4.webp|img/work/muna-identidad/muna-identidad-detalle-5.webp|img/work/muna-identidad/muna-identidad-detalle-6.webp"></div>
                         <div class="gallery-card__face gallery-card__face--back" style="--card-back-bg: #fa1e5a; --card-back-fg: #ffffff;">
                             <span class="gallery-card__back-title">MuNa</span>
                             <span class="gallery-card__back-year">2026</span>
@@ -328,7 +331,7 @@
 
                 <article class="gallery-card gallery-card--square gallery-card--4" tabindex="0" aria-label="GAMEFORGE, 2026" title="GAMEFORGE, 2026 – ver proyecto / view project" data-work-target="gameforge">
                     <div class="gallery-card__inner">
-                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/work/gameforge/gameforge-detalle-1.webp');"></div>
+                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/work/gameforge/gameforge-detalle-1.webp');" data-slides="img/work/gameforge/gameforge-detalle-1.webp|img/work/gameforge/gameforge-portada.webp|img/work/gameforge/gameforge-detalle-2.webp|img/work/gameforge/gameforge-detalle-3.webp|img/work/gameforge/gameforge-detalle-4.webp"></div>
                         <div class="gallery-card__face gallery-card__face--back" style="--card-back-bg: #00a0eb; --card-back-fg: #ffffff;">
                             <span class="gallery-card__back-title">GAMEFORGE</span>
                             <span class="gallery-card__back-year">2026</span>
@@ -339,7 +342,7 @@
 
                 <article class="gallery-card gallery-card--square gallery-card--5" tabindex="0" aria-label="RADIO OLÍMPICA, 2026" title="RADIO OLÍMPICA, 2026 – ver proyecto / view project" data-work-target="radio-olimpica">
                     <div class="gallery-card__inner">
-                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/work/radio-olimpica/radio-olimpica-portada.webp');"></div>
+                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/work/radio-olimpica/radio-olimpica-portada.webp');" data-slides="img/work/radio-olimpica/radio-olimpica-portada.webp|img/work/radio-olimpica/radio-olimpica-detalle-1.webp|img/work/radio-olimpica/radio-olimpica-detalle-2.webp|img/work/radio-olimpica/radio-olimpica-detalle-3.webp"></div>
                         <div class="gallery-card__face gallery-card__face--back" style="--card-back-bg: #ffff00; --card-back-fg: #121212;">
                             <span class="gallery-card__back-title">RADIO OLÍMPICA</span>
                             <span class="gallery-card__back-year">2026</span>
@@ -350,7 +353,7 @@
 
                 <article class="gallery-card gallery-card--square gallery-card--6" tabindex="0" aria-label="VIDA INVISIBLES, 2023" title="VIDA INVISIBLES, 2023 – ver proyecto / view project" data-work-target="vidas-invisibles">
                     <div class="gallery-card__inner">
-                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/work/vidas-invisibles/vidas-invisibles-tarjeta-vertical.webp');"></div>
+                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/work/vidas-invisibles/vidas-invisibles-tarjeta-vertical.webp');" data-slides="img/work/vidas-invisibles/vidas-invisibles-tarjeta-vertical.webp|img/work/vidas-invisibles/vidas-invisibles-portada.webp|img/work/vidas-invisibles/vidas-invisibles-detalle-1.webp|img/work/vidas-invisibles/vidas-invisibles-detalle-2.webp|img/work/vidas-invisibles/vidas-invisibles-detalle-3.webp|img/work/vidas-invisibles/vidas-invisibles-detalle-4.webp|img/work/vidas-invisibles/vidas-invisibles-detalle-5.webp|img/work/vidas-invisibles/vidas-invisibles-detalle-6.webp|img/work/vidas-invisibles/vidas-invisibles-detalle-7.webp"></div>
                         <div class="gallery-card__face gallery-card__face--back" style="--card-back-bg: #01fff5; --card-back-fg: #121212;">
                             <span class="gallery-card__back-title">VIDA INVISIBLES</span>
                             <span class="gallery-card__back-year">2023</span>
@@ -361,7 +364,7 @@
 
                 <article class="gallery-card gallery-card--square gallery-card--7" tabindex="0" aria-label="TRADICIONES Y MURALES, 2024" title="TRADICIONES Y MURALES, 2024 – ver proyecto / view project" data-work-target="entre-tradiciones-y-murales">
                     <div class="gallery-card__inner">
-                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/work/entre-tradiciones-y-murales/entre-tradiciones-y-murales-portada.webp');"></div>
+                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/work/entre-tradiciones-y-murales/entre-tradiciones-y-murales-portada.webp');" data-slides="img/work/entre-tradiciones-y-murales/entre-tradiciones-y-murales-portada.webp|img/work/entre-tradiciones-y-murales/entre-tradiciones-y-murales-detalle-1.webp|img/work/entre-tradiciones-y-murales/entre-tradiciones-y-murales-detalle-2.webp|img/work/entre-tradiciones-y-murales/entre-tradiciones-y-murales-detalle-3.webp|img/work/entre-tradiciones-y-murales/entre-tradiciones-y-murales-detalle-4.webp|img/work/entre-tradiciones-y-murales/entre-tradiciones-y-murales-detalle-5.webp|img/work/entre-tradiciones-y-murales/entre-tradiciones-y-murales-detalle-6.webp|img/work/entre-tradiciones-y-murales/entre-tradiciones-y-murales-detalle-7.webp"></div>
                         <div class="gallery-card__face gallery-card__face--back" style="--card-back-bg: #fa1e5a; --card-back-fg: #ffffff;">
                             <span class="gallery-card__back-title">TRADICIONES Y MURALES</span>
                             <span class="gallery-card__back-year">2024</span>
@@ -372,7 +375,7 @@
 
                 <article class="gallery-card gallery-card--square gallery-card--9" tabindex="0" aria-label="MuNa WEB, 2026" title="MuNa WEB, 2026 – ver proyecto / view project" data-work-target="muna-sitio-web">
                     <div class="gallery-card__inner">
-                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/work/muna-sitio-web/muna-sitio-web-tarjeta.webp');"></div>
+                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/work/muna-sitio-web/muna-sitio-web-tarjeta.webp');" data-slides="img/work/muna-sitio-web/muna-sitio-web-tarjeta.webp|img/work/muna-sitio-web/muna-sitio-web-portada.webp|img/work/muna-sitio-web/muna-sitio-web-detalle-1.webp|img/work/muna-sitio-web/muna-sitio-web-detalle-2.webp|img/work/muna-sitio-web/muna-sitio-web-detalle-3.webp|img/work/muna-sitio-web/muna-sitio-web-detalle-4.webp|img/work/muna-sitio-web/muna-sitio-web-detalle-5.webp"></div>
                         <div class="gallery-card__face gallery-card__face--back" style="--card-back-bg: #00a0eb; --card-back-fg: #ffffff;">
                             <span class="gallery-card__back-title">MuNa WEB</span>
                             <span class="gallery-card__back-year">2026</span>
@@ -388,24 +391,70 @@
 
             const clamp01 = (value) => Math.max(0, Math.min(1, value));
 
-            const updateReveal = (card, state, event) => {
-                const rect = card.getBoundingClientRect();
-                const pointerX = clamp01((event.clientX - rect.left) / rect.width);
-                const pointerY = clamp01((event.clientY - rect.top) / rect.height);
+            // Optimizado: se guarda el tamaño de la tarjeta al entrar (sin medir en cada
+            // movimiento) y los cambios se aplican como máximo una vez por fotograma.
+            const supportsPointer = 'PointerEvent' in window;
+            let layoutVersion = 0;
+            const invalidateRects = () => {
+                layoutVersion += 1;
+            };
+            window.addEventListener('scroll', invalidateRects, { passive: true });
+            window.addEventListener('resize', invalidateRects, { passive: true });
+
+            const getRect = (card, state) => {
+                if (!state.rect || state.rectVersion !== layoutVersion) {
+                    state.rect = card.getBoundingClientRect();
+                    state.rectVersion = layoutVersion;
+                }
+
+                return state.rect;
+            };
+
+            const flushReveal = (card, state) => {
+                state.frame = 0;
+                const rect = getRect(card, state);
+
+                if (!rect.width || !rect.height) {
+                    return;
+                }
+
+                const pointerX = clamp01((state.clientX - rect.left) / rect.width);
+                const pointerY = clamp01((state.clientY - rect.top) / rect.height);
                 const revealSize = Math.max(8, Math.min(44, 8 + (1 - Math.min(pointerX, 1 - pointerX, pointerY, 1 - pointerY)) * 36));
 
-                state.revealX = `${(pointerX * 100).toFixed(2)}%`;
-                state.revealY = `${(pointerY * 100).toFixed(2)}%`;
-                state.revealSize = `${revealSize.toFixed(2)}%`;
+                const revealX = `${(pointerX * 100).toFixed(1)}%`;
+                const revealY = `${(pointerY * 100).toFixed(1)}%`;
+                const size = `${revealSize.toFixed(1)}%`;
 
-                card.style.setProperty('--reveal-x', state.revealX);
-                card.style.setProperty('--reveal-y', state.revealY);
-                card.style.setProperty('--reveal-size', state.revealSize);
+                if (revealX !== state.revealX) {
+                    state.revealX = revealX;
+                    card.style.setProperty('--reveal-x', revealX);
+                }
+
+                if (revealY !== state.revealY) {
+                    state.revealY = revealY;
+                    card.style.setProperty('--reveal-y', revealY);
+                }
+
+                if (size !== state.revealSize) {
+                    state.revealSize = size;
+                    card.style.setProperty('--reveal-size', size);
+                }
+            };
+
+            const updateReveal = (card, state, event) => {
+                state.clientX = event.clientX;
+                state.clientY = event.clientY;
+
+                if (!state.frame) {
+                    state.frame = window.requestAnimationFrame(() => flushReveal(card, state));
+                }
             };
 
             const activateCard = (card, state, event) => {
                 window.clearTimeout(state.hideTimer);
                 state.active = true;
+                state.rect = null;
                 card.classList.add('is-active');
 
                 if (event) {
@@ -420,6 +469,13 @@
 
             const deactivateCard = (card, state) => {
                 state.active = false;
+
+                if (state.frame) {
+                    window.cancelAnimationFrame(state.frame);
+                    state.frame = 0;
+                }
+
+                state.revealSize = '0%';
                 card.style.setProperty('--reveal-size', '0%');
 
                 state.hideTimer = window.setTimeout(() => {
@@ -433,6 +489,11 @@
                 const state = {
                     active: false,
                     hideTimer: null,
+                    frame: 0,
+                    rect: null,
+                    rectVersion: -1,
+                    clientX: 0,
+                    clientY: 0,
                     revealX: '50%',
                     revealY: '50%',
                     revealSize: '0%',
@@ -451,7 +512,7 @@
                 };
 
                 const moveHandler = (event) => {
-                    if (!card.classList.contains('is-active') || event.pointerType === 'touch') {
+                    if (!state.active || event.pointerType === 'touch') {
                         return;
                     }
 
@@ -462,12 +523,11 @@
                     deactivateCard(card, state);
                 };
 
-                card.addEventListener('pointerenter', enterHandler);
-                card.addEventListener('mouseenter', enterHandler);
-                card.addEventListener('pointermove', moveHandler);
-                card.addEventListener('mousemove', moveHandler);
-                card.addEventListener('pointerleave', leaveHandler);
-                card.addEventListener('mouseleave', leaveHandler);
+                // Solo eventos pointer (o mouse si el navegador no los tiene): antes se
+                // escuchaban los dos y cada movimiento se procesaba dos veces.
+                card.addEventListener(supportsPointer ? 'pointerenter' : 'mouseenter', enterHandler);
+                card.addEventListener(supportsPointer ? 'pointermove' : 'mousemove', moveHandler, { passive: true });
+                card.addEventListener(supportsPointer ? 'pointerleave' : 'mouseleave', leaveHandler);
 
                 card.addEventListener('focus', () => {
                     activateCard(card, state);
@@ -484,7 +544,11 @@
                         return;
                     }
 
-                    window.location.href = `work.html#${target}`;
+                    if (window.nahimuIrA) {
+                        window.nahimuIrA('proyectos', target);
+                    } else {
+                        window.location.href = `proyectos#${encodeURIComponent(target)}`;
+                    }
                 };
 
                 card.addEventListener('click', openWorkSection);
