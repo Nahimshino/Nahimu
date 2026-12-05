@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+    <url>
+        <loc>https://nahimshino.github.io/Nahimu/</loc>
+        <lastmod>2026-12-05</lastmod>
+        <priority>1.0</priority>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/og/nahimu-og.jpg</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://nahimshino.github.io/Nahimu/work.html</loc>
+        <lastmod>2026-12-05</lastmod>
+        <priority>0.9</priority>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/radio-jumandy/radio-jumandy-portada.webp</image:loc></image:image>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/radio-jumandy/radio-jumandy-detalle-1.webp</image:loc></image:image>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/radio-jumandy/radio-jumandy-detalle-2.webp</image:loc></image:image>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/cemplaza-club/cemplaza-club-portada.webp</image:loc></image:image>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/cemplaza-club/cemplaza-club-detalle-1.webp</image:loc></image:image>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/cemplaza-club/cemplaza-club-detalle-2.webp</image:loc></image:image>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/gameforge/gameforge-portada.webp</image:loc></image:image>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/gameforge/gameforge-detalle-1.webp</image:loc></image:image>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/gameforge/gameforge-detalle-2.webp</image:loc></image:image>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/radio-olimpica/radio-olimpica-portada.webp</image:loc></image:image>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/radio-olimpica/radio-olimpica-detalle-1.webp</image:loc></image:image>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/radio-olimpica/radio-olimpica-detalle-2.webp</image:loc></image:image>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/muna-identidad/muna-identidad-portada.webp</image:loc></image:image>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/muna-identidad/muna-identidad-detalle-1.webp</image:loc></image:image>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/muna-identidad/muna-identidad-detalle-2.webp</image:loc></image:image>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/muna-sitio-web/muna-sitio-web-portada.webp</image:loc></image:image>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/muna-sitio-web/muna-sitio-web-detalle-1.webp</image:loc></image:image>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/muna-sitio-web/muna-sitio-web-detalle-2.webp</image:loc></image:image>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/entre-tradiciones-y-murales/entre-tradiciones-y-murales-portada.webp</image:loc></image:image>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/entre-tradiciones-y-murales/entre-tradiciones-y-murales-detalle-1.webp</image:loc></image:image>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/entre-tradiciones-y-murales/entre-tradiciones-y-murales-detalle-2.webp</image:loc></image:image>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/vidas-invisibles/vidas-invisibles-portada.webp</image:loc></image:image>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/vidas-invisibles/vidas-invisibles-detalle-1.webp</image:loc></image:image>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/work/vidas-invisibles/vidas-invisibles-detalle-2.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://nahimshino.github.io/Nahimu/about-contact.html</loc>
+        <lastmod>2026-12-05</lastmod>
+        <priority>0.8</priority>
+        <image:image><image:loc>https://nahimshino.github.io/Nahimu/img/about/nahim-escudero-retrato.webp</image:loc></image:image>
+    </url>
+</urlset>

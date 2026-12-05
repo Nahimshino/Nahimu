@@ -3,17 +3,72 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home - Nahimu</title>
-    <meta name="description" content="Nahimu portfolio by Nahim Escudero, an Interactive Media Designer, Multimedia Designer, Graphic Designer, and UX/UI Designer creating bilingual work in English and Spanish.">
+    <title>Nahimu | Nahim Escudero – Interactive Media &amp; UX/UI Designer</title>
+    <meta name="description" content="Nahimu portfolio by Nahim Escudero, an Interactive Media Designer, Multimedia Designer, Graphic Designer, and UX/UI Designer from Quito, Ecuador, creating bilingual work in English and Spanish.">
+    <meta name="author" content="Nahim Escudero">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="canonical" href="https://nahimshino.github.io/Nahimu/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nahimu">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="es_EC">
+    <meta property="og:url" content="https://nahimshino.github.io/Nahimu/">
     <meta property="og:title" content="Home - Nahimu | Interactive Media Designer / Diseñador de Medios Interactivos">
     <meta property="og:description" content="Nahimu portfolio by Nahim Escudero, an Interactive Media Designer, Multimedia Designer, Graphic Designer, and UX/UI Designer creating bilingual work in English and Spanish.">
-    <meta property="og:type" content="website">
-    <link rel="icon" type="image/svg+xml" href="img/gatogojo_black-01.svg">
+    <meta property="og:image" content="https://nahimshino.github.io/Nahimu/img/og/nahimu-og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Nahimu logo – Nahim Escudero, Interactive Media Designer">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Home - Nahimu | Interactive Media Designer / Diseñador de Medios Interactivos">
+    <meta name="twitter:description" content="Portfolio of Nahim Escudero: interactive media, multimedia, graphic and UX/UI design.">
+    <meta name="twitter:image" content="https://nahimshino.github.io/Nahimu/img/og/nahimu-og.jpg">
+
+    <link rel="icon" type="image/svg+xml" href="img/brand/favicon-gato-gojo.svg">
+    <link rel="apple-touch-icon" href="img/brand/apple-touch-icon.png">
+    <link rel="preload" href="fonts/CaviarDreams.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preconnect" href="https://unpkg.com" crossorigin>
     <link rel="stylesheet" href="styles.css">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": "https://nahimshino.github.io/Nahimu/#website",
+                "url": "https://nahimshino.github.io/Nahimu/",
+                "name": "Nahimu",
+                "inLanguage": ["en", "es"],
+                "publisher": { "@id": "https://nahimshino.github.io/Nahimu/#person" }
+            },
+            {
+                "@type": "Person",
+                "@id": "https://nahimshino.github.io/Nahimu/#person",
+                "name": "Nahim Escudero",
+                "alternateName": "Nahimu",
+                "url": "https://nahimshino.github.io/Nahimu/",
+                "image": "https://nahimshino.github.io/Nahimu/img/about/nahim-escudero-retrato.webp",
+                "jobTitle": ["Interactive Media Designer", "Graphic Designer", "UI/UX Designer"],
+                "hasCredential": { "@type": "EducationalOccupationalCredential", "credentialCategory": "Minor", "name": "Minor en Diseño Gráfico Comunicacional" },
+                "knowsAbout": ["Diseño gráfico", "Diseño UX/UI", "Diseño web", "Identidad visual", "Fotografía", "Adobe Photoshop", "Adobe Illustrator", "Adobe InDesign", "Adobe After Effects", "Adobe Premiere Pro"],
+                "address": { "@type": "PostalAddress", "addressLocality": "Quito", "addressCountry": "EC" },
+                "knowsLanguage": ["es", "en"],
+                "sameAs": [
+                    "https://www.instagram.com/bueno_nfh/",
+                    "https://www.linkedin.com/in/nahim-escudero-824821280/"
+                ]
+            }
+        ]
+    }
+    </script>
 </head>
 <body>
     <header class="site-header" id="siteHeader">
-        <button class="site-header__toggle" id="navToggle" type="button" aria-controls="siteNav" aria-expanded="false">
+        <button class="site-header__toggle" id="navToggle" type="button" aria-controls="siteNav" aria-expanded="false" aria-label="Abrir menú / Open menu">
             <span class="site-header__toggle-bars" aria-hidden="true">
                 <span></span>
                 <span></span>
@@ -22,9 +77,9 @@
         </button>
     </header>
 
-    <nav class="site-nav" id="siteNav" aria-hidden="true">
-        <div class="site-nav__links" aria-label="Primary navigation">
-            <a class="site-nav__link" href="#hero">HOME</a>
+    <nav class="site-nav" id="siteNav" aria-label="Primary navigation" aria-hidden="true" inert>
+        <div class="site-nav__links">
+            <a class="site-nav__link" href="#hero" aria-current="page">HOME</a>
             <span class="site-nav__slash" aria-hidden="true">/</span>
             <a class="site-nav__link" href="#gallery">GALLERY</a>
             <span class="site-nav__slash" aria-hidden="true">/</span>
@@ -38,19 +93,20 @@
 
     <main class="page">
         <section class="hero" id="hero" aria-label="Nahimu portfolio cover">
+            <h1 class="sr-only">Nahimu – Nahim Escudero, Interactive Media Designer, Graphic Designer &amp; UI/UX Designer</h1>
             <div class="logo-stack" aria-label="Nahimu logo interaction">
-                <img class="logo logo-layer logo-top-4" src="img/nahimu_RED.svg" alt="Nahimu red top" />
-                <img class="logo logo-layer logo-top-3" src="img/nahimu_YELLOW.svg" alt="Nahimu yellow top" />
-                <img class="logo logo-layer logo-top-2" src="img/nahimu_CIAN.svg" alt="Nahimu cian top" />
-                <img class="logo logo-layer logo-top-1" src="img/nahimu_BLUE.svg" alt="Nahimu blue top" />
-                <button class="logo-trigger" id="logoTrigger" type="button" aria-label="Show portfolio state">
-                    <img class="logo logo-main logo-black" src="img/nahimu_BLACK.svg" alt="Nahimu" />
-                    <img class="logo logo-main logo-white" src="img/nahimu_BLANCO.svg" alt="Nahimu" />
+                <img class="logo logo-layer logo-top-4" src="img/brand/nahimu-logo-rojo.svg" alt="" aria-hidden="true" />
+                <img class="logo logo-layer logo-top-3" src="img/brand/nahimu-logo-amarillo.svg" alt="" aria-hidden="true" />
+                <img class="logo logo-layer logo-top-2" src="img/brand/nahimu-logo-cian.svg" alt="" aria-hidden="true" />
+                <img class="logo logo-layer logo-top-1" src="img/brand/nahimu-logo-azul.svg" alt="" aria-hidden="true" />
+                <button class="logo-trigger" id="logoTrigger" type="button" aria-label="Show portfolio state" title="Nahimu">
+                    <img class="logo logo-main logo-black" src="img/brand/nahimu-logo-negro.svg" alt="Nahimu" />
+                    <img class="logo logo-main logo-white" src="img/brand/nahimu-logo-blanco.svg" alt="" aria-hidden="true" />
                 </button>
-                <img class="logo logo-layer logo-bottom-1" src="img/nahimu_BLUE.svg" alt="Nahimu blue bottom" />
-                <img class="logo logo-layer logo-bottom-2" src="img/nahimu_CIAN.svg" alt="Nahimu cian bottom" />
-                <img class="logo logo-layer logo-bottom-3" src="img/nahimu_YELLOW.svg" alt="Nahimu yellow bottom" />
-                <img class="logo logo-layer logo-bottom-4" src="img/nahimu_RED.svg" alt="Nahimu red bottom" />
+                <img class="logo logo-layer logo-bottom-1" src="img/brand/nahimu-logo-azul.svg" alt="" aria-hidden="true" />
+                <img class="logo logo-layer logo-bottom-2" src="img/brand/nahimu-logo-cian.svg" alt="" aria-hidden="true" />
+                <img class="logo logo-layer logo-bottom-3" src="img/brand/nahimu-logo-amarillo.svg" alt="" aria-hidden="true" />
+                <img class="logo logo-layer logo-bottom-4" src="img/brand/nahimu-logo-rojo.svg" alt="" aria-hidden="true" />
             </div>
             <p class="subtitle" id="subtitle">Interactive Media Designer</p>
         </section>
@@ -198,12 +254,14 @@
                 body.classList.add('nav-open');
                 navToggle?.setAttribute('aria-expanded', 'true');
                 siteNav?.setAttribute('aria-hidden', 'false');
+                if (siteNav) siteNav.inert = false;
             };
 
             const closeNav = () => {
                 body.classList.remove('nav-open');
                 navToggle?.setAttribute('aria-expanded', 'false');
                 siteNav?.setAttribute('aria-hidden', 'true');
+                if (siteNav) siteNav.inert = true;
             };
 
             navToggle?.addEventListener('click', () => {
@@ -228,71 +286,71 @@
                     <span class="gallery__title-line">GALLE</span>
                     <span class="gallery__title-line gallery__title-line--bottom">RY</span>
                 </h2>
-                <div class="gallery__mark-swap">
-                    <img class="gallery__mark gallery__mark--default" src="img/zoro_logo-11.svg" alt="Zoro logo" />
-                    <img class="gallery__mark gallery__mark--color" src="img/zoro_logo_color-11-11.svg" alt="" />
+                <div class="gallery__mark-swap" aria-hidden="true">
+                    <img class="gallery__mark gallery__mark--default" src="img/brand/zoro.svg" alt="" aria-hidden="true" />
+                    <img class="gallery__mark gallery__mark--color" src="img/brand/zoro-color.svg" alt="" />
                 </div>
             </div>
 
-            <div class="gallery__grid" aria-label="Gallery artwork cards">
-                <article class="gallery-card gallery-card--wide gallery-card--1" tabindex="0" aria-label="LA DIABLADA, 2024" data-work-target="la-diablada">
+            <div class="gallery__grid gallery__grid--eight" aria-label="Gallery artwork cards">
+                <article class="gallery-card gallery-card--wide gallery-card--1" tabindex="0" aria-label="RADIO JUMANDY, 2026" title="RADIO JUMANDY, 2026 – ver proyecto / view project" data-work-target="radio-jumandy">
                     <div class="gallery-card__inner">
-                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/Expresiones-25.svg');"></div>
+                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/work/radio-jumandy/radio-jumandy-tarjeta.webp');"></div>
                         <div class="gallery-card__face gallery-card__face--back" style="--card-back-bg: #ffff00; --card-back-fg: #121212;">
-                            <span class="gallery-card__back-title">LA DIABLADA</span>
-                            <span class="gallery-card__back-year">2024</span>
+                            <span class="gallery-card__back-title">RADIO JUMANDY</span>
+                            <span class="gallery-card__back-year">2026</span>
                         </div>
                         <div class="gallery-card__peel" aria-hidden="true"></div>
                     </div>
                 </article>
 
-                <article class="gallery-card gallery-card--wide gallery-card--2" tabindex="0" aria-label="GAMEFORGE, 2025" data-work-target="gameforge">
+                <article class="gallery-card gallery-card--wide gallery-card--2" tabindex="0" aria-label="CEMPLAZA CLUB, 2026" title="CEMPLAZA CLUB, 2026 – ver proyecto / view project" data-work-target="cemplaza-club">
                     <div class="gallery-card__inner">
-                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/GameForge (2)-24.svg');"></div>
+                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/work/cemplaza-club/cemplaza-club-portada.webp');"></div>
                         <div class="gallery-card__face gallery-card__face--back" style="--card-back-bg: #01fff5; --card-back-fg: #121212;">
-                            <span class="gallery-card__back-title">GAMEFORGE</span>
-                            <span class="gallery-card__back-year">2025</span>
+                            <span class="gallery-card__back-title">CEMPLAZA CLUB</span>
+                            <span class="gallery-card__back-year">2026</span>
                         </div>
                         <div class="gallery-card__peel" aria-hidden="true"></div>
                     </div>
                 </article>
 
-                <article class="gallery-card gallery-card--square gallery-card--3" tabindex="0" aria-label="ÚNICO, 2025" data-work-target="unico">
+                <article class="gallery-card gallery-card--square gallery-card--3" tabindex="0" aria-label="MuNa, 2026" title="MuNa, 2026 – ver proyecto / view project" data-work-target="muna-identidad">
                     <div class="gallery-card__inner">
-                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/PTipo_Nahim-01.svg');"></div>
+                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/work/muna-identidad/muna-identidad-tarjeta-vertical.webp');"></div>
                         <div class="gallery-card__face gallery-card__face--back" style="--card-back-bg: #fa1e5a; --card-back-fg: #ffffff;">
-                            <span class="gallery-card__back-title">ÚNICO</span>
-                            <span class="gallery-card__back-year">2025</span>
+                            <span class="gallery-card__back-title">MuNa</span>
+                            <span class="gallery-card__back-year">2026</span>
                         </div>
                         <div class="gallery-card__peel" aria-hidden="true"></div>
                     </div>
                 </article>
 
-                <article class="gallery-card gallery-card--square gallery-card--4" tabindex="0" aria-label="TRADICIONES Y MURALES, 2024" data-work-target="entre-tradiciones-y-murales">
+                <article class="gallery-card gallery-card--square gallery-card--4" tabindex="0" aria-label="GAMEFORGE, 2026" title="GAMEFORGE, 2026 – ver proyecto / view project" data-work-target="gameforge">
                     <div class="gallery-card__inner">
-                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/tradi-27.svg');"></div>
+                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/work/gameforge/gameforge-tarjeta.webp');"></div>
                         <div class="gallery-card__face gallery-card__face--back" style="--card-back-bg: #00a0eb; --card-back-fg: #ffffff;">
-                            <span class="gallery-card__back-title">TRADICIONES Y MURALES</span>
-                            <span class="gallery-card__back-year">2024</span>
+                            <span class="gallery-card__back-title">GAMEFORGE</span>
+                            <span class="gallery-card__back-year">2026</span>
                         </div>
                         <div class="gallery-card__peel" aria-hidden="true"></div>
                     </div>
                 </article>
 
-                <article class="gallery-card gallery-card--square gallery-card--5" tabindex="0" aria-label="TOO/SO TRIANGLES, 2024" data-work-target="too-so-triangles">
+                <article class="gallery-card gallery-card--square gallery-card--5" tabindex="0" aria-label="RADIO OLÍMPICA, 2026" title="RADIO OLÍMPICA, 2026 – ver proyecto / view project" data-work-target="radio-olimpica">
                     <div class="gallery-card__inner">
-                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/triangles-26.svg');"></div>
+                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/work/radio-olimpica/radio-olimpica-portada.webp');"></div>
                         <div class="gallery-card__face gallery-card__face--back" style="--card-back-bg: #ffff00; --card-back-fg: #121212;">
-                            <span class="gallery-card__back-title">TOO/SO TRIANGLES</span>
-                            <span class="gallery-card__back-year">2024</span>
+                            <span class="gallery-card__back-title">RADIO OLÍMPICA</span>
+                            <span class="gallery-card__back-year">2026</span>
                         </div>
                         <div class="gallery-card__peel" aria-hidden="true"></div>
                     </div>
                 </article>
 
-                <article class="gallery-card gallery-card--square gallery-card--6" tabindex="0" aria-label="VIDA INVISIBLES, 2023" data-work-target="vidas-invisibles">
+                <article class="gallery-card gallery-card--square gallery-card--6" tabindex="0" aria-label="VIDA INVISIBLES, 2023" title="VIDA INVISIBLES, 2023 – ver proyecto / view project" data-work-target="vidas-invisibles">
                     <div class="gallery-card__inner">
-                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/vi-29.svg');"></div>
+                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/work/vidas-invisibles/vidas-invisibles-tarjeta.webp');"></div>
                         <div class="gallery-card__face gallery-card__face--back" style="--card-back-bg: #01fff5; --card-back-fg: #121212;">
                             <span class="gallery-card__back-title">VIDA INVISIBLES</span>
                             <span class="gallery-card__back-year">2023</span>
@@ -301,33 +359,22 @@
                     </div>
                 </article>
 
-                <article class="gallery-card gallery-card--square gallery-card--7" tabindex="0" aria-label="INTERACT2HACK, 2026" data-work-target="interact2hack">
+                <article class="gallery-card gallery-card--square gallery-card--7" tabindex="0" aria-label="TRADICIONES Y MURALES, 2024" title="TRADICIONES Y MURALES, 2024 – ver proyecto / view project" data-work-target="entre-tradiciones-y-murales">
                     <div class="gallery-card__inner">
-                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/i2h-23.svg');"></div>
+                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/work/entre-tradiciones-y-murales/entre-tradiciones-y-murales-tarjeta.webp');"></div>
                         <div class="gallery-card__face gallery-card__face--back" style="--card-back-bg: #fa1e5a; --card-back-fg: #ffffff;">
-                            <span class="gallery-card__back-title">INTERACT2HACK</span>
-                            <span class="gallery-card__back-year">2026</span>
-                        </div>
-                        <div class="gallery-card__peel" aria-hidden="true"></div>
-                    </div>
-                </article>
-
-                <article class="gallery-card gallery-card--square gallery-card--8" tabindex="0" aria-label="METRO NOCHE, 2024" data-work-target="metro-noche">
-                    <div class="gallery-card__inner">
-                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/metro-28.svg');"></div>
-                        <div class="gallery-card__face gallery-card__face--back" style="--card-back-bg: #00a0eb; --card-back-fg: #ffffff;">
-                            <span class="gallery-card__back-title">METRO NOCHE</span>
+                            <span class="gallery-card__back-title">TRADICIONES Y MURALES</span>
                             <span class="gallery-card__back-year">2024</span>
                         </div>
                         <div class="gallery-card__peel" aria-hidden="true"></div>
                     </div>
                 </article>
 
-                <article class="gallery-card gallery-card--square gallery-card--9" tabindex="0" aria-label="ANIME, 2026" data-work-target="anime">
+                <article class="gallery-card gallery-card--square gallery-card--9" tabindex="0" aria-label="MuNa WEB, 2026" title="MuNa WEB, 2026 – ver proyecto / view project" data-work-target="muna-sitio-web">
                     <div class="gallery-card__inner">
-                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/anime-30.svg');"></div>
-                        <div class="gallery-card__face gallery-card__face--back" style="--card-back-bg: #ffff00; --card-back-fg: #121212;">
-                            <span class="gallery-card__back-title">ANIME</span>
+                        <div class="gallery-card__face gallery-card__face--front" style="--card-image: url('img/work/muna-sitio-web/muna-sitio-web-tarjeta.webp');"></div>
+                        <div class="gallery-card__face gallery-card__face--back" style="--card-back-bg: #00a0eb; --card-back-fg: #ffffff;">
+                            <span class="gallery-card__back-title">MuNa WEB</span>
                             <span class="gallery-card__back-year">2026</span>
                         </div>
                         <div class="gallery-card__peel" aria-hidden="true"></div>
@@ -456,8 +503,8 @@
 
             <div class="contact__content">
                 <div class="contact__illustration" aria-hidden="true">
-                    <img class="contact__illustration-image contact__illustration-image--default" src="img/gatogojo_black-12.svg" alt="" />
-                    <img class="contact__illustration-image contact__illustration-image--color" src="img/gatogojo_color-12-12.svg" alt="" />
+                    <img class="contact__illustration-image contact__illustration-image--default" src="img/brand/gato-gojo.svg" alt="" />
+                    <img class="contact__illustration-image contact__illustration-image--color" src="img/brand/gato-gojo-color.svg" alt="" />
                 </div>
 
                 <form class="contact__form" action="#" method="post">
@@ -468,7 +515,7 @@
 
                     <label class="contact__field contact__field--country">
                         <span class="contact__label">Country</span>
-                        <select name="country" required>
+                        <select name="country" autocomplete="country" required>
                             <option value="" selected disabled>Select your Country</option>
                         </select>
                     </label>
@@ -483,7 +530,7 @@
                         <div class="contact__phone-row">
                             <label class="contact__phone-select">
                                 <span class="contact__sr-only">Country code</span>
-                                <select name="phoneCode" required>
+                                <select name="phoneCode" autocomplete="tel-country-code" required>
                                     <option value="" selected disabled>Code</option>
                                 </select>
                             </label>
@@ -622,49 +669,38 @@
                     });
             };
 
+            const buildLocationsFromLibphonenumber = () => {
+                const lib = window.libphonenumber;
+
+                if (!lib?.getCountries || !lib?.getCountryCallingCode) {
+                    return null;
+                }
+
+                const regionNames = typeof Intl.DisplayNames === 'function'
+                    ? new Intl.DisplayNames(['en'], { type: 'region' })
+                    : null;
+
+                return lib.getCountries().map((cca2) => ({
+                    name: regionNames?.of(cca2) || cca2,
+                    cca2,
+                    dialCodes: [`+${lib.getCountryCallingCode(cca2)}`],
+                }));
+            };
+
             const populateLocationSelects = async () => {
                 if (!countrySelect || !phoneCodeSelect) {
                     return;
                 }
 
+                let locations = null;
+
                 try {
-                    const response = await fetch('https://restcountries.com/v3.1/all?fields=name,cca2,idd');
-                    const countries = await response.json();
-
-                    const sortedCountries = countries
-                        .filter((country) => country?.name?.common && country?.cca2)
-                        .sort((left, right) => left.name.common.localeCompare(right.name.common, 'en'));
-
-                    countrySelect.innerHTML = '<option value="" selected disabled>Select your Country</option>';
-                    phoneCodeSelect.innerHTML = '<option value="" selected disabled>Code</option>';
-
-                    sortedCountries.forEach((country) => {
-                        const flag = flagEmoji(country.cca2);
-
-                        const countryOption = document.createElement('option');
-                        countryOption.value = country.cca2;
-                        countryOption.textContent = `${flag} ${country.name.common}`;
-                        countrySelect.appendChild(countryOption);
-
-                        const root = country.idd?.root || '';
-                        const suffixes = Array.isArray(country.idd?.suffixes) && country.idd.suffixes.length > 0 ? country.idd.suffixes : [''];
-
-                        if (!root) {
-                            return;
-                        }
-
-                        suffixes.forEach((suffix) => {
-                            const dialCode = `${root}${suffix}`;
-                            const phoneOption = document.createElement('option');
-                            phoneOption.value = dialCode;
-                            phoneOption.dataset.region = country.cca2;
-                            phoneOption.textContent = `${flag} ${country.name.common} (${dialCode})`;
-                            phoneCodeSelect.appendChild(phoneOption);
-                        });
-                    });
+                    locations = buildLocationsFromLibphonenumber();
                 } catch {
-                    appendLocationOptions(fallbackLocations);
+                    locations = null;
                 }
+
+                appendLocationOptions(locations && locations.length > 0 ? locations : fallbackLocations);
             };
 
             const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;

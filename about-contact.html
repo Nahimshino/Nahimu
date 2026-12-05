@@ -3,17 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About & Contact - Nahimu</title>
-    <meta name="description" content="About Nahim Escudero and contact details for Nahimu, an Interactive Media Designer, Multimedia Designer, Graphic Designer, and UX/UI Designer working in English and Spanish.">
+    <title>About &amp; Contact | Nahimu – Nahim Escudero, Interactive Media Designer</title>
+    <meta name="description" content="About Nahim Escudero (Nahimu), Interactive Media, Graphic and UX/UI Designer from Quito, Ecuador, with a minor in Communication Graphic Design and proficiency in all Adobe programs. Contact details in English and Spanish.">
+    <meta name="author" content="Nahim Escudero">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="canonical" href="https://nahimshino.github.io/Nahimu/about-contact.html">
+
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Nahimu">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="es_EC">
+    <meta property="og:url" content="https://nahimshino.github.io/Nahimu/about-contact.html">
     <meta property="og:title" content="About & Contact - Nahimu | Diseñador de Medios Interactivos / Interactive Media Designer">
     <meta property="og:description" content="About Nahim Escudero and contact details for Nahimu, an Interactive Media Designer, Multimedia Designer, Graphic Designer, and UX/UI Designer working in English and Spanish.">
-    <meta property="og:type" content="website">
-    <link rel="icon" type="image/svg+xml" href="img/gatogojo_black-01.svg">
+    <meta property="og:image" content="https://nahimshino.github.io/Nahimu/img/og/nahimu-og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Nahimu logo – Nahim Escudero, Interactive Media Designer">
+    <meta property="profile:first_name" content="Nahim">
+    <meta property="profile:last_name" content="Escudero">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="About & Contact - Nahimu">
+    <meta name="twitter:description" content="About Nahim Escudero (Nahimu), Interactive Media Designer from Quito, Ecuador, and how to get in touch.">
+    <meta name="twitter:image" content="https://nahimshino.github.io/Nahimu/img/og/nahimu-og.jpg">
+
+    <link rel="icon" type="image/svg+xml" href="img/brand/favicon-gato-gojo.svg">
+    <link rel="apple-touch-icon" href="img/brand/apple-touch-icon.png">
+    <link rel="preload" href="fonts/LEMONMILK-Bold.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preconnect" href="https://unpkg.com" crossorigin>
     <link rel="stylesheet" href="styles.css">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://nahimshino.github.io/Nahimu/about-contact.html",
+        "name": "About & Contact - Nahimu",
+        "inLanguage": ["en", "es"],
+        "mainEntity": {
+            "@type": "Person",
+            "@id": "https://nahimshino.github.io/Nahimu/#person",
+            "name": "Nahim Escudero",
+            "alternateName": "Nahimu",
+            "url": "https://nahimshino.github.io/Nahimu/",
+            "image": "https://nahimshino.github.io/Nahimu/img/about/nahim-escudero-retrato.webp",
+            "jobTitle": ["Interactive Media Designer", "Graphic Designer", "UI/UX Designer"],
+            "description": "Diseñador de medios interactivos con minor en Diseño Gráfico Comunicacional y dominio de todos los programas de Adobe.",
+            "hasCredential": { "@type": "EducationalOccupationalCredential", "credentialCategory": "Minor", "name": "Minor en Diseño Gráfico Comunicacional" },
+            "knowsAbout": ["Diseño gráfico", "Diseño UX/UI", "Diseño web", "Identidad visual", "Fotografía", "Adobe Photoshop", "Adobe Illustrator", "Adobe InDesign", "Adobe After Effects", "Adobe Premiere Pro"],
+            "address": { "@type": "PostalAddress", "addressLocality": "Quito", "addressCountry": "EC" },
+            "sameAs": [
+                "https://www.instagram.com/bueno_nfh/",
+                "https://www.linkedin.com/in/nahim-escudero-824821280/"
+            ]
+        }
+    }
+    </script>
 </head>
 <body class="about-contact-page">
     <header class="site-header" id="siteHeader">
-        <button class="site-header__toggle" id="navToggle" type="button" aria-controls="siteNav" aria-expanded="false">
+        <button class="site-header__toggle" id="navToggle" type="button" aria-controls="siteNav" aria-expanded="false" aria-label="Abrir menú / Open menu">
             <span class="site-header__toggle-bars" aria-hidden="true">
                 <span></span>
                 <span></span>
@@ -21,8 +72,8 @@
             </span>
         </button>
     </header>
-    <nav class="site-nav" id="siteNav" aria-hidden="true">
-        <div class="site-nav__links" aria-label="Primary navigation">
+    <nav class="site-nav" id="siteNav" aria-label="Primary navigation" aria-hidden="true" inert>
+        <div class="site-nav__links">
             <a class="site-nav__link" href="index.html#hero">HOME</a>
             <span class="site-nav__slash" aria-hidden="true">/</span>
             <a class="site-nav__link" href="index.html#gallery">GALLERY</a>
@@ -44,18 +95,19 @@
                 </h1>
 
                 <div class="about__logo-swap" aria-hidden="true">
-                    <img class="about__logo about__logo--default" src="img/einlogo-14.svg" alt="" />
-                    <img class="about__logo about__logo--color" src="img/einlogo_color-14-14.svg" alt="" />
+                    <img class="about__logo about__logo--default" src="img/brand/ein.svg" alt="" />
+                    <img class="about__logo about__logo--color" src="img/brand/ein-color.svg" alt="" />
                 </div>
             </div>
 
             <div class="about__content">
-                <div class="about__media">
-                    <img class="about__photo" src="img/foto1.png" alt="Portrait photo" />
-                </div>
+                <figure class="about__media">
+                    <img class="about__photo" src="img/about/nahim-escudero-retrato.webp" width="992" height="1056" alt="Retrato de Nahim Escudero, diseñador de medios interactivos" title="Nahim Escudero – Nahimu" fetchpriority="high" decoding="async" />
+                    <figcaption class="about__caption">Nahim Escudero · Quito, Ecuador <span lang="en">/ Interactive Media Designer</span></figcaption>
+                </figure>
                 <div class="about__copy">
-                    <p class="spanish-normal">Este portafolio presenta el trabajo multidisciplinario de Nahim Escudero, un espacio donde el diseño visual converge con la tecnología y la identidad cultural. La colección destaca proyectos que van desde la reinterpretación de tradiciones ecuatorianas como la Diablada de Píllaro y el arte generativo interactivo basado en código, hasta soluciones innovadoras para la salud mental como el peluche terapéutico MAO, que integra inteligencia artificial para brindar apoyo emocional. Bajo la identidad personal 'Nahimu', término que simboliza el proceso de 'llegar a ser', este sitio refleja un compromiso con la creatividad, la autenticidad y el desarrollo de experiencias que conectan el pasado cultural con el futuro digital.</p>
-                    <p class="english-muted">This portfolio showcases the multidisciplinary work of Nahim Escudero, a space where visual design converges with technology and cultural identity. The collection highlights projects ranging from reinterpretations of Ecuadorian traditions such as the Diablada de Píllaro and interactive generative art based on code, to innovative mental health solutions like the MAO therapeutic plush, which integrates artificial intelligence to provide emotional support. Under the personal identity 'Nahimu'—a term that symbolizes the process of 'becoming'—this site reflects a commitment to creativity, authenticity, and the development of experiences that connect cultural heritage with the digital future.</p>
+                    <p class="spanish-normal" lang="es">Este portafolio presenta el trabajo multidisciplinario de Nahim Escudero, un espacio donde el diseño visual converge con la tecnología y la identidad cultural. La colección destaca proyectos que van desde la reinterpretación de tradiciones ecuatorianas como la Diablada de Píllaro y el arte generativo interactivo basado en código, hasta soluciones innovadoras para la salud mental como el peluche terapéutico MAO, que integra inteligencia artificial para brindar apoyo emocional. Bajo la identidad personal 'Nahimu', término que simboliza el proceso de 'llegar a ser', este sitio refleja un compromiso con la creatividad, la autenticidad y el desarrollo de experiencias que conectan el pasado cultural con el futuro digital. Nahim cuenta con un minor en Diseño Gráfico Comunicacional y maneja todos los programas de Adobe, como Photoshop, Illustrator, InDesign, After Effects y Premiere Pro.</p>
+                    <p class="english-muted">This portfolio showcases the multidisciplinary work of Nahim Escudero, a space where visual design converges with technology and cultural identity. The collection highlights projects ranging from reinterpretations of Ecuadorian traditions such as the Diablada de Píllaro and interactive generative art based on code, to innovative mental health solutions like the MAO therapeutic plush, which integrates artificial intelligence to provide emotional support. Under the personal identity 'Nahimu'—a term that symbolizes the process of 'becoming'—this site reflects a commitment to creativity, authenticity, and the development of experiences that connect cultural heritage with the digital future. Nahim holds a minor in Communication Graphic Design and is proficient in the entire Adobe suite, including Photoshop, Illustrator, InDesign, After Effects and Premiere Pro.</p>
                 </div>
             </div>
         </section>
@@ -69,8 +121,8 @@
                 </h2>
 
                 <div class="contact__logo-swap" aria-hidden="true">
-                    <img class="contact__logo contact__logo--default" src="img/9colas_black-15.svg" alt="" />
-                    <img class="contact__logo contact__logo--color" src="img/9colas_color-15-16.svg" alt="" />
+                    <img class="contact__logo contact__logo--default" src="img/brand/nueve-colas.svg" alt="" />
+                    <img class="contact__logo contact__logo--color" src="img/brand/nueve-colas-color.svg" alt="" />
                 </div>
             </div>
 
@@ -83,7 +135,7 @@
 
                     <label class="contact__field contact__field--country">
                         <span class="contact__label">Country</span>
-                        <select name="country" required>
+                        <select name="country" autocomplete="country" required>
                             <option value="" selected disabled>Select your Country</option>
                         </select>
                     </label>
@@ -98,7 +150,7 @@
                         <div class="contact__phone-row">
                             <label class="contact__phone-select">
                                 <span class="contact__sr-only">Country code</span>
-                                <select name="phoneCode" required>
+                                <select name="phoneCode" autocomplete="tel-country-code" required>
                                     <option value="" selected disabled>Code</option>
                                 </select>
                             </label>
@@ -200,12 +252,14 @@
                 body.classList.add('nav-open');
                 navToggle?.setAttribute('aria-expanded', 'true');
                 siteNav?.setAttribute('aria-hidden', 'false');
+                if (siteNav) siteNav.inert = false;
             };
 
             const closeNav = () => {
                 body.classList.remove('nav-open');
                 navToggle?.setAttribute('aria-expanded', 'false');
                 siteNav?.setAttribute('aria-hidden', 'true');
+                if (siteNav) siteNav.inert = true;
             };
 
             navToggle?.addEventListener('click', () => {
@@ -289,49 +343,38 @@
                     });
             };
 
+            const buildLocationsFromLibphonenumber = () => {
+                const lib = window.libphonenumber;
+
+                if (!lib?.getCountries || !lib?.getCountryCallingCode) {
+                    return null;
+                }
+
+                const regionNames = typeof Intl.DisplayNames === 'function'
+                    ? new Intl.DisplayNames(['en'], { type: 'region' })
+                    : null;
+
+                return lib.getCountries().map((cca2) => ({
+                    name: regionNames?.of(cca2) || cca2,
+                    cca2,
+                    dialCodes: [`+${lib.getCountryCallingCode(cca2)}`],
+                }));
+            };
+
             const populateLocationSelects = async () => {
                 if (!countrySelect || !phoneCodeSelect) {
                     return;
                 }
 
+                let locations = null;
+
                 try {
-                    const response = await fetch('https://restcountries.com/v3.1/all?fields=name,cca2,idd');
-                    const countries = await response.json();
-
-                    const sortedCountries = countries
-                        .filter((country) => country?.name?.common && country?.cca2)
-                        .sort((left, right) => left.name.common.localeCompare(right.name.common, 'en'));
-
-                    countrySelect.innerHTML = '<option value="" selected disabled>Select your Country</option>';
-                    phoneCodeSelect.innerHTML = '<option value="" selected disabled>Code</option>';
-
-                    sortedCountries.forEach((country) => {
-                        const flag = flagEmoji(country.cca2);
-
-                        const countryOption = document.createElement('option');
-                        countryOption.value = country.cca2;
-                        countryOption.textContent = `${flag} ${country.name.common}`;
-                        countrySelect.appendChild(countryOption);
-
-                        const root = country.idd?.root || '';
-                        const suffixes = Array.isArray(country.idd?.suffixes) && country.idd.suffixes.length > 0 ? country.idd.suffixes : [''];
-
-                        if (!root) {
-                            return;
-                        }
-
-                        suffixes.forEach((suffix) => {
-                            const dialCode = `${root}${suffix}`;
-                            const phoneOption = document.createElement('option');
-                            phoneOption.value = dialCode;
-                            phoneOption.dataset.region = country.cca2;
-                            phoneOption.textContent = `${flag} ${country.name.common} (${dialCode})`;
-                            phoneCodeSelect.appendChild(phoneOption);
-                        });
-                    });
+                    locations = buildLocationsFromLibphonenumber();
                 } catch {
-                    appendLocationOptions(fallbackLocations);
+                    locations = null;
                 }
+
+                appendLocationOptions(locations && locations.length > 0 ? locations : fallbackLocations);
             };
 
             const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;

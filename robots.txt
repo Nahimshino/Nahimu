@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /img/Nueva%20carpeta/
+
+Sitemap: https://nahimshino.github.io/Nahimu/sitemap.xml
